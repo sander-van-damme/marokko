@@ -28,7 +28,7 @@ jobs:
       - name: Prepare static site
         run: |
           mkdir -p _site
-          cp index.html leaflet.js leaflet.css LEAFLET-LICENSE.txt sw.js _site/
+          cp index.html leaflet.js leaflet.css LEAFLET-LICENSE.txt sw.js offline-roads.js OSM-DATA-LICENSE.txt _site/
           touch _site/.nojekyll
           test -s _site/index.html
       - name: Upload Pages artifact

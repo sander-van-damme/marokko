@@ -1,0 +1,4 @@
+Offline road and waterway data derived from OpenStreetMap contributors, downloaded 28 December 2026 from Overpass API.
+Data © OpenStreetMap contributors, available under ODbL 1.0: https://opendatacommons.org/licenses/odbl/1-0/
+Attribution and copyright information: https://www.openstreetmap.org/copyright
+The offline-roads.js file is a derived database distributed under the ODbL. It contains grouped encoded polylines from mapped public roads, paths and waterways in the Fès, Sefrou and Bhalil region. No raster map tiles are bundled or downloaded for offline use.
