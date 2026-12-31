@@ -1,8 +1,8 @@
 // App shell and local offline map. Do not cache or pre-download external map tiles.
-const CACHE='fes-guide-v4';
+const CACHE='fes-guide-v5';
 const ROOT=new URL('./',self.location.href);
 const HOME=new URL('index.html',ROOT).href;
-const FILES=['index.html','leaflet.js','leaflet.css','offline-roads.js'].map(x=>new URL(x,ROOT).href);
+const FILES=['index.html','leaflet.js','leaflet.css','offline-roads.js','offline-rabat.js'].map(x=>new URL(x,ROOT).href);
 const getCache=()=>caches.open(CACHE);
 self.addEventListener('install',event=>event.waitUntil((async()=>{
  const cache=await getCache();
